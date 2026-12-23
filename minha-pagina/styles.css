@@ -95,7 +95,7 @@ label {
     margin-top: 20px;
 }
 
-.form-dados-solicitante {
+.form-dados-solicitante{
     display: flex;
     flex-direction: column;
     border-radius: 25px;
@@ -104,11 +104,16 @@ label {
     margin-top: 20px;
 }
 
-.dados-sensiveis, .itens-pedido {
+.dados-sensiveis, .itens-pedido, .observacoes {
     display: flex;
+    justify-content: center;
     align-items: center;
     border-radius: 25px;
     background-color: #f3f4f6;
     padding: 2%;
     margin-top: 20px;
+}
+
+.observacoes-coluna {
+    padding: 10px;
 }

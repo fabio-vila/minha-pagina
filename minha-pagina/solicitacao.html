@@ -12,7 +12,7 @@
         <form action="" method="POST">
             <h2>Dados do solicitante</h2>
             <div class="form-dados-solicitante">
-                <div class="dados-sensiveis">
+                <div class="dados-sensiveis"">
                     <label for="nome">Nome:</label>
                     <input type="text" id="nome" name="nome" required><br><br>
         
@@ -55,6 +55,20 @@
                 </div>
             </div>
 
+            <h2>Observações</h2>
+            <div class="observacoes">
+                <div class="observacoes-coluna">
+                    <label for="justificativa">Justificativa:</label><br>
+                    <textarea id="justificativa" name="justificativa" rows="4" cols="50"></textarea>
+                </div>
+                <div class="observacoes-coluna">
+                    <label for="urgencia">Urgência:</label><br>
+                    <input type="radio" id="urgencia" name="urgencia" value="baixa">
+                    <label for="urgencia">Normal</label><br>
+                    <input type="radio" id="urgencia" name="urgencia" value="media">
+                    <label for="urgencia">Urgente</label><br>
+                </div>
+            </div>
             <input type="submit" value="Enviar">
         </form>
     </div>
