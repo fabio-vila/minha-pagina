@@ -104,7 +104,7 @@ label {
     margin-top: 20px;
 }
 
-.dados-sensiveis, .itens-pedido, .observacoes {
+.dados-sensiveis, .itens-pedido, .observacoes, .situacao {
     display: flex;
     justify-content: center;
     align-items: center;
@@ -116,4 +116,11 @@ label {
 
 .observacoes-coluna {
     padding: 10px;
+}
+
+.botao-submit {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 20px;
 }

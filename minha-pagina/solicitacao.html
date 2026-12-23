@@ -12,7 +12,7 @@
         <form action="" method="POST">
             <h2>Dados do solicitante</h2>
             <div class="form-dados-solicitante">
-                <div class="dados-sensiveis"">
+                <div class="dados-sensiveis">
                     <label for="nome">Nome:</label>
                     <input type="text" id="nome" name="nome" required><br><br>
         
@@ -69,7 +69,18 @@
                     <label for="urgencia">Urgente</label><br>
                 </div>
             </div>
-            <input type="submit" value="Enviar">
+
+            <div class="botao-submit">
+                <input type="submit" value="Enviar">
+            </div>
+
+            <h2>Situação da solicitação</h2>
+            <div class="situacao">
+                <readonly>
+                    <label for="situacao">Situação:</label>
+                    <input type="text" id="situacao" name="situacao" value="Em análise" readonly>
+                </readonly>
+            </div>
         </form>
     </div>
 </body>
