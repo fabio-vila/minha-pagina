@@ -1,0 +1,60 @@
+body {
+    font-family: "Montserrat", sans-serif;
+    margin: 20px;
+    background-color: #f9fafb;
+}
+
+a {
+    color: #1d4ed8;
+    background-color: transparent;
+    text-decoration: none;
+    font-weight: bold;
+    padding-bottom: 4px;
+    border-bottom: 2px solid #93c5fd;
+    transition: color 0.2s ease, background-color 0.2s ease, border-color 0.2s ease;
+}
+
+a:hover {
+    transition: color 0.2s ease, background-color 0.2s ease, border-color 0.2s ease;
+    color: #2563eb;
+    background-color: #cdd6e2;
+    border-color: #60a5fa;
+}
+
+.perfil {
+    border-radius: 25px;
+    background-color: #f3f4f6;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    padding: 2%
+}
+
+.container-foto-perfil {
+    flex-shrink: 0;
+    padding: 5px;
+}
+
+.foto-perfil {
+    border-radius: 50%;
+}
+
+.perfil-introducao {
+    margin-left: 20px;
+}
+
+.container-links {
+    border-radius: 25px;
+    padding-bottom: 25px;
+    padding-top: 25px;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+.container-sobre-mim {
+    border-radius: 25px;
+    background-color: #f3f4f6;
+    padding: 2%;
+    margin-top: 20px;
+}
