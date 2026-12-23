@@ -51,6 +51,12 @@ input[type="submit"] {
     transition: background-color 0.2s ease, transform 0.15s ease;
 }
 
+label {
+    margin-bottom: 8px;
+    font-weight: bold;
+    padding:10px;
+}
+
 .perfil {
     border-radius: 25px;
     background-color: #f3f4f6;
@@ -98,17 +104,11 @@ input[type="submit"] {
     margin-top: 20px;
 }
 
-.dados-sensiveis {
+.dados-sensiveis, .itens-pedido {
     display: flex;
     align-items: center;
     border-radius: 25px;
     background-color: #f3f4f6;
     padding: 2%;
     margin-top: 20px;
-}
-
-label {
-    margin-bottom: 8px;
-    font-weight: bold;
-    padding:10px;
 }

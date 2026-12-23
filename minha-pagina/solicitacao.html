@@ -10,6 +10,7 @@
     <div class="container-form">
         <h1>Solicitação de informações</h1>
         <form action="" method="POST">
+            <h2>Dados do solicitante</h2>
             <div class="form-dados-solicitante">
                 <div class="dados-sensiveis">
                     <label for="nome">Nome:</label>
@@ -31,8 +32,31 @@
                     <option value="Contabilidade">Contabilidade</option>
                 </select><br><br>
             </div>
+
+            <h2>Itens do pedido</h2>
+            <div class="itens-pedido">
+                <div class="coluna-pedido">
+                    <label for="item">Item</label><br>
+                    <input type="text" id="item" name="item[]" required><br><br>
+                    <input type="text" id="item" name="item[]" required><br><br>
+                    <input type="text" id="item" name="item[]" required><br><br>
+                </div>
+                <div class="coluna-pedido">
+                    <label for="quantidade">Quantidade</label><br>
+                    <input type="text" id="quantidade" name="quantidade[]" required><br><br>
+                    <input type="text" id="quantidade" name="quantidade[]" required><br><br>
+                    <input type="text" id="quantidade" name="quantidade[]" required><br><br>
+                </div>
+                <div class="coluna-pedido">
+                    <label for="valor-unitario">Valor Unitário</label><br>
+                    <input type="text" id="valor-unitario" name="valor-unitario[]" required><br><br>
+                    <input type="text" id="valor-unitario" name="valor-unitario[]" required><br><br>
+                    <input type="text" id="valor-unitario" name="valor-unitario[]" required><br><br>
+                </div>
+            </div>
+
+            <input type="submit" value="Enviar">
         </form>
-        <input type="submit" value="Enviar">
     </div>
 </body>
 </html>
