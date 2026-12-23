@@ -89,7 +89,7 @@ input[type="submit"] {
     margin-top: 20px;
 }
 
-.container-solicitacao {
+.form-dados-solicitante {
     display: flex;
     flex-direction: column;
     border-radius: 25px;
@@ -98,20 +98,17 @@ input[type="submit"] {
     margin-top: 20px;
 }
 
-.container-form {
+.dados-sensiveis {
+    display: flex;
     align-items: center;
-    width: 100%;
-    max-width: 440px;
-    background-color: #ffffff;
-    padding: 2rem;
-    border-radius: 16px;
-    border-top: 5px solid #1d4ed8;
-    box-shadow: 0 12px 30px rgba(15, 23, 42, 0.1);
+    border-radius: 25px;
+    background-color: #f3f4f6;
+    padding: 2%;
+    margin-top: 20px;
 }
 
-.container-form h1 {
-  margin: 0 0 1.5rem;
-  font-size: 1.5rem;
-  color: #1e3a8a;
-  text-align: center;
+label {
+    margin-bottom: 8px;
+    font-weight: bold;
+    padding:10px;
 }
