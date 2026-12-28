@@ -133,17 +133,49 @@ label {
     margin-top: 20px;
 }
 
+.form-solicitacao {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.secao-formulario {
+    min-width: 0;
+}
+
+.secao-larga,
+.form-solicitacao > .botao-submit {
+    grid-column: 1 / -1;
+}
+
 .form-dados-solicitante {
     background-color: var(--cor-fundo-destaque);
     border: 1px solid var(--cor-bordas);
-    display: flex;
-    flex-direction: column;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
     border-radius: 12px;
     padding: 2%;
     margin-top: 20px;
 }
 
-.dados-sensiveis, .itens-pedido, .observacoes, .situacao {
+.campo-form {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+}
+
+.campo-form label {
+    padding: 0;
+}
+
+.campo-form input,
+.campo-form select {
+    box-sizing: border-box;
+    width: 100%;
+}
+
+.itens-pedido, .observacoes, .situacao {
     background-color: var(--cor-fundo-destaque);
     border: 1px solid var(--cor-bordas);
     display: flex;
@@ -155,11 +187,39 @@ label {
     font-size: 1rem;
 }
 
-.label-setor {
-    margin-bottom: 8px;
-    font-weight: 600;
-    padding: 10px;
-    font-size: 1rem;
+@media (max-width: 600px) {
+    .form-solicitacao {
+        grid-template-columns: 1fr;
+    }
+
+    .form-dados-solicitante {
+        grid-template-columns: 1fr;
+    }
+
+    .itens-pedido,
+    .observacoes,
+    .situacao {
+        flex-direction: column;
+    }
+
+    .coluna-pedido,
+    .observacoes-coluna {
+        box-sizing: border-box;
+        width: 100%;
+        margin-right: 0;
+    }
+
+    .coluna-pedido input,
+    .coluna-pedido select,
+    .observacoes textarea,
+    .situacao input {
+        box-sizing: border-box;
+        width: 100%;
+    }
+
+    .situacao {
+        align-items: stretch;
+    }
 }
 
 .form-control {
